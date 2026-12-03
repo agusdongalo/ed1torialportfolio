@@ -40,10 +40,10 @@ function ContactScene() {
           </p>
           <a
             data-reveal
-            href="mailto:hello@agusdongalo.me"
+            href="mailto:agusdongalo@yahoo.com"
             className="mt-5 inline-block border-b-2 border-black pb-1 font-display text-3xl uppercase tracking-wide transition-colors hover:text-white md:text-5xl"
           >
-            hello@agusdongalo.me
+            agusdongalo@yahoo.com
           </a>
         </div>
         <div className="md:col-span-6 md:text-right">
