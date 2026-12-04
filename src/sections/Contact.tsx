@@ -62,7 +62,7 @@ function ContactScene() {
             ))}
           </ul>
           <div data-reveal className="mt-6 flex items-center gap-4 font-mono text-[11px] uppercase tracking-[0.2em] md:justify-end">
-            <span>© 2026 Agus Dongalo</span>
+            <span>© 2026 Agus Don Galo</span>
             <button
               type="button"
               onClick={() => scrollToY(0)}

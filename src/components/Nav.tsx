@@ -82,7 +82,7 @@ export default function Nav() {
       >
         AGUS<span className="text-accent">.</span>
         <span className={`ml-2 hidden align-middle font-mono text-[10px] tracking-[0.25em] md:inline ${onLight ? "text-black/60" : "text-white/50"}`}>
-          DONGALO
+          DON GALO
         </span>
       </button>
       <nav aria-label="Primary">

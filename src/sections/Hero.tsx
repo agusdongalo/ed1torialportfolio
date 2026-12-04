@@ -51,7 +51,7 @@ function AboutScene() {
           </span>
         </h2>
         <p data-reveal className="mt-8 max-w-xl text-base leading-relaxed text-white/80 md:text-lg">
-          I’m Agus Dongalo — a creative developer and designer who builds immersive, spatial
+          I’m Agus Don Galo — a creative developer and designer who builds immersive, spatial
           interfaces. Typography, camera movement and light do the storytelling; code makes it
           feel physical.
         </p>
